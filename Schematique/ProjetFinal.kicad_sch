@@ -1,0 +1,224 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "293c7f6d-c794-4b81-9be2-bf138004b738")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 69.85 27.94)
+		(size 25.4 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "4a0f4d8a-0065-467b-9bf4-83692e256809")
+		(property "Sheetname" "PowerRegulation"
+			(at 69.85 27.2284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "PwrReg.kicad_sch"
+			(at 69.85 43.7646 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ProjetFinal"
+				(path "/293c7f6d-c794-4b81-9be2-bf138004b738"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 120.65 27.94)
+		(size 24.13 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "88e76f1d-0546-4bff-ac4b-402659d8a5f5")
+		(property "Sheetname" "MLXGridArray"
+			(at 120.65 27.2284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MlxGrid.kicad_sch"
+			(at 120.65 43.7646 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ProjetFinal"
+				(path "/293c7f6d-c794-4b81-9be2-bf138004b738"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 95.25 27.94)
+		(size 25.4 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "9b1f4396-1b97-435a-b107-2f21b096b795")
+		(property "Sheetname" "uControllerAndLogic"
+			(at 95.25 27.2284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Main.kicad_sch"
+			(at 95.25 43.7646 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ProjetFinal"
+				(path "/293c7f6d-c794-4b81-9be2-bf138004b738"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 36.83 27.94)
+		(size 33.02 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "9f9a604e-5d6a-4749-9ef6-3bfdf28d1d38")
+		(property "Sheetname" "MCPPowerCircuit"
+			(at 36.83 27.2284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCPPowerCircuit.kicad_sch"
+			(at 36.83 43.7646 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ProjetFinal"
+				(path "/293c7f6d-c794-4b81-9be2-bf138004b738"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 144.78 27.94)
+		(size 22.86 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "f1361d10-6cfb-4fb4-a574-129dc22d9649")
+		(property "Sheetname" "WirelessTransmission"
+			(at 144.78 27.2284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "NrfWireless.kicad_sch"
+			(at 144.78 43.7646 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ProjetFinal"
+				(path "/293c7f6d-c794-4b81-9be2-bf138004b738"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
